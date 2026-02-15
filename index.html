@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Content Security Policy for enhanced security -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; 
+                 script-src 'self' 'unsafe-inline'; 
+                 style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; 
+                 font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;
+                 img-src 'self' data:;
+                 connect-src 'self';">
+
+  <title>Kushal Kumar H G | Automation Test Engineer</title>
+  <meta name="description"
+    content="Portfolio of Kushal Kumar H G — Automation Test Engineer with 3+ years of experience in Selenium, Java, REST Assured, and CI/CD automation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@8..144,400..500&display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="mediaqueries.css" />
+</head>
+
+<body>
+  <!-- ===== ANIMATED PIXEL BACKGROUND ===== -->
+  <canvas id="pixel-canvas"></canvas>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="desktop-nav">
+    <div class="logo" id="nav-logo"></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <nav id="hamburger-nav">
+    <div class="logo" id="mobile-logo"></div>
+    <div class="hamburger-menu">
+      <div class="hamburger-icon" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="menu-links">
+        <li><a href="#about" onclick="toggleMenu()">About</a></li>
+        <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+        <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+        <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+        <li><a href="#certifications" onclick="toggleMenu()">Certifications</a></li>
+        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-photo-container animate-on-scroll">
+        <div class="hero-photo-wrapper">
+          <div class="hero-photo-ring"></div>
+          <img id="hero-photo" src="" alt="" class="hero-photo" />
+        </div>
+      </div>
+      <div class="hero-text animate-on-scroll">
+        <p class="hero-greeting" id="hero-greeting"></p>
+        <h1 class="hero-name" id="hero-name"></h1>
+        <p class="hero-role" id="hero-role"></p>
+        <p class="hero-description" id="hero-description"></p>
+        <p class="hero-description-sub" id="hero-description-sub"></p>
+        <div class="hero-cta" id="hero-cta"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about">
+    <div class="section-header animate-on-scroll">
+      <p class="section-subtitle" id="about-subtitle"></p>
+      <h2 class="section-title" id="about-title"></h2>
+    </div>
+    <div class="about-content">
+      <div class="about-left">
+        <div class="about-cards animate-on-scroll" id="about-cards"></div>
+        <div class="about-text animate-on-scroll" id="about-text"></div>
+      </div>
+      <div class="about-photo animate-on-scroll">
+        <img id="about-photo" src="" alt="About" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section id="skills">
+    <div class="section-header animate-on-scroll">
+      <p class="section-subtitle" id="skills-subtitle"></p>
+      <h2 class="section-title" id="skills-title"></h2>
+    </div>
+    <div class="skills-container" id="skills-container"></div>
+  </section>
+
+  <!-- ===== EXPERIENCE SECTION ===== -->
+  <section id="experience">
+    <div class="section-header animate-on-scroll">
+      <p class="section-subtitle" id="experience-subtitle"></p>
+      <h2 class="section-title" id="experience-title"></h2>
+    </div>
+    <div class="timeline animate-on-scroll" id="experience-timeline"></div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects">
+    <div class="section-header animate-on-scroll">
+      <p class="section-subtitle" id="projects-subtitle"></p>
+      <h2 class="section-title" id="projects-title"></h2>
+    </div>
+    <div class="projects-container" id="projects-container"></div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS SECTION ===== -->
+  <section id="certifications">
+    <div class="section-header animate-on-scroll">
+      <p class="section-subtitle" id="certs-subtitle"></p>
+      <h2 class="section-title" id="certs-title"></h2>
+    </div>
+    <div class="certs-grid animate-on-scroll" id="certs-grid"></div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact">
+    <div class="section-header animate-on-scroll">
+      <p class="section-subtitle" id="contact-subtitle"></p>
+      <h2 class="section-title" id="contact-title"></h2>
+    </div>
+    <div class="contact-content animate-on-scroll">
+      <p class="contact-text" id="contact-text"></p>
+      <div class="contact-cards" id="contact-cards"></div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo" id="footer-logo"></div>
+      <ul class="footer-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <p class="footer-copyright" id="footer-copyright"></p>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
